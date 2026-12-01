@@ -1,5 +1,88 @@
 [
   {
+    "version": "0.18.0",
+    "tag": "v0.18.0",
+    "codename": "The Four Seasons",
+    "date": "2026-12-01",
+    "stable": true,
+    "notes": "...and we're off",
+    "highlights": [
+      "While the Oracle opens, a small house draws itself a line at a time over the sea and its door lights up, where it used to say \"Opening the house.\" in words.",
+      "The library's stair is open like the office's: thin treads on two rails with the room showing through underneath, where it was a solid block of steps.",
+      "In the Oracle a jump is a person's: about 45 centimetres standing and 60 at a run, where it was near twice that.",
+      "Ceilings are solid. A jump from furniture used to carry you up through the lounge's roof.",
+      "The library's name over its stair is whole. Its first letter was cut off, because the round wall is flat panels and the sign's end sat inside the next one. A name longer than \"Library\" is drawn smaller on the library's three signs, so it fits the same space.",
+      "The Oracle has a Cerebro room. An elevator on the office's west wall downstairs, between the two windows, opens as you come near and takes you down when you press E, to a sphere forty metres under the house, lined with panels that glow and shimmer.",
+      "A bridge crosses the sphere to a round platform with a console, and over it every agent turns slowly as an orb, bigger for more tokens spent this week and amber when its turns have been failing. The elevator at the bridge's end takes you back up. Only you ride it: no agent goes down. A fall over a rail lands on a floor at the bottom, where a third elevator goes back up to the bridge.",
+      "Cerebro can show its roster as a graph: two icons in its head switch between the table and the graph. Each agent is a bubble with its face in it, bigger for more tokens spent, placed by two measures you pick, such as turns across and time to the first word up.",
+      "Point at a bubble to see its figures, and press it to open the agent under the graph. The bubbles glide to their new places when an axis or the period changes, and drift a little while they sit.",
+      "Hedwig has Cerebro too, with the same table, graph and agent page. Its tab is there while monitoring is on in Atlantis, and comes and goes with the switch.",
+      "An agent's page in Cerebro says much more about how it works: what its tokens are estimated to have cost at Ollama Cloud's prices, what its model calls were for, how often an answer was cut off at its cap, how full the window was, how often it was nudged and whether it then acted, how many tool calls were right first time, repeated work, work passed to and from other agents, and its grades by auditor and model. In the window and in Hedwig.",
+      "The Garage's question whether to reply is counted by post: yes, no, unclear, failed, and the questions let go once another agent said yes, which were missing from its cost before.",
+      "Copying an agent's answer, asking again within a minute and clearing a chat are counted, as a sign of how useful its answers were. Never what was copied."
+    ],
+    "sections": [
+      {
+        "type": "Added",
+        "items": [
+          "`Elevator` and `CerebroRoom` in `src/runek/`, `src/world/lifts.ts`, and the ride in the Oracle's `Actions` and `Scene`. The house file has the three elevators and the room, and the outgoing defaults are `world/superseded/12.json`, `13.json`, `14.json` and `15.json`, the third a default that was installed and never committed.",
+          "`Ocean`'s water is 25 metres deep rather than bottomless, and a place in Cerebro's room counts as in the world though it is below `LOWEST`.",
+          "The room's lower half is solid, a trimesh collider, with a deck at the bottom. Its floor used to be wider than the sphere, so walking across it left the room and put you back at the front door.",
+          "`CerebroGraph.tsx` draws the bubbles, `setView` keeps the chosen view, and the axes are kept on the machine.",
+          "`GET /api/cerebro` and `GET /api/cerebro/{agent}` on Hedwig's server, through `cerebro::roster_of` and `cerebro::agent_of`, and `Event::Cerebro` when monitoring is switched.",
+          "`cerebro.db` migration 2. A call gains its purpose, finish, the model that answered, the settings and window sent, the provider's timings, cached tokens, prompt and tool fingerprints and the app's version. A turn gains its nudges, recalls, recovery, thread length, pruning and parent, and a tool run its fault and fingerprints. New tables: `meta`, `gates`, `grades`, `reactions` and `waits`.",
+          "`cerebro::Pending` records a call let go before it ended as `dropped`. `Chunk.model`, `Chunk.timings` and `Usage.cached_tokens` in core, read from every wire.",
+          "`tools::misfit` and `tools::path_of`, `garage::declines` and `audit::RUBRIC` in core. `cerebro_reaction` and `POST /api/cerebro/copied`.",
+          "`atlantis_cerebro::prices` with Ollama Cloud's per-token prices and an optional `prices.json`, and `backend::slot`'s queue counts, folded into a `waits` row a minute.",
+          "`TurnPlan.parent` and `TurnPlan.trial`, the second for a trial runner that does not exist yet."
+        ]
+      }
+    ],
+    "assets": [
+      {
+        "os": "macOS",
+        "arch": "Universal, Apple Silicon and Intel",
+        "format": "DMG",
+        "filename": "Atlantis_0.18.0_universal.dmg",
+        "url": "https://github.com/anistark/atlantis-web/releases/download/v0.18.0/Atlantis_0.18.0_universal.dmg",
+        "size": "33 MB"
+      },
+      {
+        "os": "Windows",
+        "arch": "x64",
+        "format": "Installer",
+        "filename": "Atlantis_0.18.0_x64-setup.exe",
+        "url": "https://github.com/anistark/atlantis-web/releases/download/v0.18.0/Atlantis_0.18.0_x64-setup.exe",
+        "size": "12 MB"
+      },
+      {
+        "os": "Linux",
+        "arch": "x64",
+        "format": "AppImage",
+        "filename": "Atlantis_0.18.0_amd64.AppImage",
+        "url": "https://github.com/anistark/atlantis-web/releases/download/v0.18.0/Atlantis_0.18.0_amd64.AppImage",
+        "size": "102 MB"
+      },
+      {
+        "os": "Linux",
+        "arch": "x64",
+        "format": "Debian and Ubuntu",
+        "filename": "Atlantis_0.18.0_amd64.deb",
+        "url": "https://github.com/anistark/atlantis-web/releases/download/v0.18.0/Atlantis_0.18.0_amd64.deb",
+        "size": "18 MB"
+      },
+      {
+        "os": "Linux",
+        "arch": "x64",
+        "format": "Fedora and openSUSE",
+        "filename": "Atlantis-0.18.0-1.x86_64.rpm",
+        "url": "https://github.com/anistark/atlantis-web/releases/download/v0.18.0/Atlantis-0.18.0-1.x86_64.rpm",
+        "size": "18 MB"
+      }
+    ],
+    "archived": false
+  },
+  {
     "version": "0.8.1",
     "tag": "v0.8.1",
     "codename": "Fur Elise",
@@ -266,6 +349,6 @@
         "size": "19 MB"
       }
     ],
-    "archived": false
+    "archived": true
   }
 ]
