@@ -63,7 +63,7 @@
       {%- for asset in build.assets %}
       <li>
         <div>
-          <strong>{{ asset.format }}</strong>
+          <strong>{{ distros[asset.filename.split(".") | last] or asset.format }}</strong>
           <span class="caption">{{ asset.filename }} · {{ asset.size }}</span>
         </div>
         <a class="button button-quiet button-round" href="{{ asset.url }}" data-download="{{ latest.version }}" aria-label="Download {{ asset.filename }}" title="Download {{ asset.filename }}">

@@ -24,13 +24,18 @@
   </ul>
   {%- endif %}
 
+  {#- Linux ships three packages, so each says which Linux it is for where the others say the
+      platform: `distros`, in _data, names them by the file's extension. The kind of package
+      moves to the caption. -#}
   {%- for asset in release.assets %}
+  {%- set linux = asset.os == "Linux" %}
+  {%- set ext = asset.filename.split(".") | last %}
   <div class="release-asset">
     <div class="asset-label">
       <img src="/assets/app-icon.png" alt="" width="40" height="40" style="border-radius: 10px" />
       <div>
-        <strong>{{ asset.os }}</strong>
-        <span class="caption">{{ asset.arch }}{% if asset.format and asset.format != "DMG" %} · {{ asset.format }}{% endif %} · {{ asset.size }}</span>
+        <strong>{% if linux %}{{ distros[ext] or asset.format }}{% else %}{{ asset.os }}{% endif %}</strong>
+        <span class="caption">{% if linux %}Linux · {% endif %}{{ asset.arch }}{% if linux %} · {% if ext != "AppImage" %}.{% endif %}{{ ext }}{% elif asset.format and asset.format != "DMG" %} · {{ asset.format }}{% endif %} · {{ asset.size }}</span>
       </div>
     </div>
     {%- if release.archived %}

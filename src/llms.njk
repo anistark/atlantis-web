@@ -15,7 +15,7 @@ Atlantis is a {% if platforms.only %}macOS desktop app{% else %}desktop app for 
 {%- if latest %}
 - Latest version: {{ latest.version }}{% if latest.codename %} ({{ latest.codename }}){% endif %}, released {{ latest.date }}{% if alpha %}. An alpha: it works, but it is early and set up by hand{% endif %}
 {%- for asset in latest.assets %}
-- Download for {{ asset.os }}{% if asset.format != "DMG" %}, {{ asset.format }}{% endif %}: {{ asset.url }}
+- Download for {{ asset.os }}{% if asset.format != "DMG" %}, {{ distros[asset.filename.split(".") | last] or asset.format }}{% endif %}: {{ asset.url }}
 {%- endfor %}
 {%- endif %}
 - Models: Anthropic, OpenAI, ChatGPT on your plan, OpenRouter, OpenCode Go, Ollama Cloud, Ollama on your own machine, or any endpoint that speaks OpenAI's API, added by hand
