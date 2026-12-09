@@ -1,5 +1,154 @@
 [
   {
+    "version": "0.31.0",
+    "tag": "v0.31.0",
+    "codename": "Lacrimosa",
+    "date": "2026-12-09",
+    "stable": true,
+    "notes": "Smarter agents, tools, cross-communication, ...",
+    "highlights": [
+      "Everything since 0.18.0, the last public release. The versions between were not published, and their own sections below keep the detail.",
+      "Agents can ask you a question with three answers to pick from, in their chat, in the Garage, in a group and from a scheduled job, and you answer with one press, in the window or in Hedwig.",
+      "Groups: some of your agents in a room of their own, made from the roster's plus, where a message reaches only them.",
+      "Agents can run programs you allow, such as `gh` or `git`, reach folders of yours you open to them, copy, move and delete files, and hand a task to Claude Code with `ask_claude`, each off until you switch it on.",
+      "Bifrost shows what is running now and has a Manual column for jobs you start yourself, and Hedwig shows it whole.",
+      "Tron shows what each provider has cost and has left, and the window has a strip along its foot with the machine's CPU, memory and graphics, the provider answering and the versions.",
+      "A turn that fails part way keeps what it did, so asking it to carry on picks up from there.",
+      "Many more tool calls written in a model's own odd forms are read and run, and the rest are handed back to be written again instead of ending the turn silently."
+    ],
+    "sections": [
+      {
+        "type": "Agents and turns",
+        "items": [
+          "An agent that needs you to decide something asks with three answers and a box for your own words, drawn in its message. Pressing one sends a reply that quotes the question and tags the agent. A reply that ends on a question in prose is handed back once to be asked that way. Questions work in the Garage, in groups and from scheduled jobs too.",
+          "You can send to an agent while it works. Stop sits beside Send, and what you send is read at its next step without stopping it, in a chat, in the Garage and from Hedwig.",
+          "Agents know you by name, set under \"What should I call you?\" on Tron's General tab.",
+          "A turn that stops part way, at the reply cap or on any failure, keeps your message, the calls that ran, what they answered and what the model thought, with a note saying why it stopped.",
+          "Tool calls are read in many more forms: full-width bars and braces, `<tool_call name=\"...\">`, a call one bracket short, a file with a code block in it, and calls in a `json` block. One that still cannot be read is handed back to be written again and noted. Markup Atlantis does not run no longer shows in the thread, nor do a model's own segment tokens.",
+          "An answer no longer shows what a model made up after its first tool call, before the tool had answered.",
+          "An agent can look at a picture through a model that thinks, with room for both, and a look still cut off is asked once more with more room.",
+          "Agents share what they read on the web for a day, so a Garage reacting to one link makes one read. Storage lists the copies, and the auditor can have an old one read again.",
+          "The auditor sees what an agent read earlier in its thread and long before, and has room to finish its grade.",
+          "An agent's chat can be cleared from its head, and its sheet shows its audit grade."
+        ]
+      },
+      {
+        "type": "What agents can reach",
+        "items": [
+          "Programs you allow, such as `gh` or `git`, under Commands on Tron's Access tab, narrowed to the subcommands you want. A program runs as you, directly and never through a shell. An agent can ask you to allow one, with a line on why, and nothing runs until you say yes.",
+          "Folders of yours, added as read only or read and write under Folders. A folder that holds Atlantis's own data is refused.",
+          "`copy_file`, `move_file` and `delete_file`, which moves a thing to the Trash. One agent can work in another's home, all but its `SOUL.md`.",
+          "`ask_claude` hands a task to Claude Code, which works in the agent's home and the folders you opened, and answers with what it took and cost. You set whether it may read, edit or do everything, the web, the model and effort, limits on turns, minutes and dollars, which agents and jobs may ask, and which sign-in pays. Tron lists the models Claude Code takes, its account and what asks have cost."
+        ]
+      },
+      {
+        "type": "Groups and the Garage",
+        "items": [
+          "A group is some of your agents in a room of their own, with a name, a purpose, what its agents should know and a picture. It opens like the Garage, and Hedwig shows it in its chat list. The Garage and each group can be at work at the same time.",
+          "The Garage and the groups head the right sidebar, with their unread counts.",
+          "When nobody can answer an agent and the question is passed to you, the Garage's note is one line."
+        ]
+      },
+      {
+        "type": "Bifrost",
+        "items": [
+          "A Running list above the board shows every job in its run, every agent replying or working for another, and every room at work, with the step each is on, how long it has run and a stop mark.",
+          "A Manual column holds jobs with no time, started from their card and never by themselves. An agent can start one with `schedule`."
+        ]
+      },
+      {
+        "type": "Hedwig",
+        "items": [
+          "Hedwig shows Bifrost whole, with every mark a card has: run, stop, pause, schedule, make manual, edit, archive, delete and its thread.",
+          "A Library tab reads the connected library from a device: subjects as a fanned gallery of cards, the originals under `raw/` as covers, search, and a reader with its pictures, sources and the paper one press away. Nothing is written from a device.",
+          "On a phone the bar is a pill of glass over the foot of the screen. A wide window shows every agent round the Garage as bubbles when no chat is open.",
+          "Tron lists your devices by what each says it is, and you can name one. Hedwig's Tron shows each provider's usage, and how long the host has been online.",
+          "A GitHub issue or pull request linked in a message is drawn as a card with its state, in the window and in Hedwig."
+        ]
+      },
+      {
+        "type": "Tron, usage and the window",
+        "items": [
+          "Tron has seven tabs where it had thirteen. Access holds Folders, the Library, Commands, Calendars, MCP and Claude, with what agents have asked for at the top.",
+          "Tron's Models tab shows what each provider has cost and has left: a line on each card, and a Usage tab with credits, limits and spend, and for Ollama Cloud a line of spend by day, week or month and a donut by model.",
+          "A strip along the foot of the window shows the machine, its CPU, memory and graphics in use, the provider answering with how much is left, and the versions.",
+          "Figures read the same whatever the Mac's region is set to, in US dollars and thousands, millions and billions.",
+          "A sheet no longer closes when a drag that started inside it lets go over the backdrop.",
+          "A table in a message reads properly at any width, and the segmented controls and tabs answer the arrow keys.",
+          "While the Oracle opens, the Atlantis mark rises out of the sea. In the Oracle, an agent works at a desk and leaves the office 20 minutes after its last answer."
+        ]
+      },
+      {
+        "type": "Cerebro",
+        "items": [
+          "A Models tab sums each model across every agent on it: calls, failures by kind, speed, tokens, cost, audit grade and the agents on it, as a table and as a graph, in the window and in Hedwig.",
+          "Cerebro counts shared reads, cleared chats and failed audits, and reads faster."
+        ]
+      },
+      {
+        "type": "Fixes",
+        "items": [
+          "Opening Tron's Hedwig tab no longer hangs the app.",
+          "A key saved, a model switched on or a rating changed while a catalogue was being read is no longer undone, and two settings changed at once no longer drop each other.",
+          "Voice keeps working after Whisper fails badly.",
+          "An allowed subcommand typed with the program's name in front works.",
+          "A library page saved with a byte order mark, or opening on a rule, has its front matter read."
+        ]
+      },
+      {
+        "type": "Upgrading",
+        "items": [
+          "0.7 is now the oldest version that upgrades in place. Chats the earliest versions kept as files under `chats/` are no longer read in, and the Storage tab no longer offers to remove the `logs/` folder of day files that 0.3 to 0.4 wrote.",
+          "Every request the app makes goes out on one client, so a proxy changed while the app runs takes effect after a restart.",
+          "Under the hood, the turn runs under tests with no window, the largest window components and core files are split, and every provider address is built by one helper."
+        ]
+      }
+    ],
+    "assets": [
+      {
+        "os": "macOS",
+        "arch": "Universal, Apple Silicon and Intel",
+        "format": "DMG",
+        "filename": "Atlantis_0.31.0_universal.dmg",
+        "url": "https://github.com/anistark/atlantis-web/releases/download/v0.31.0/Atlantis_0.31.0_universal.dmg",
+        "size": "35 MB"
+      },
+      {
+        "os": "Windows",
+        "arch": "x64",
+        "format": "Installer",
+        "filename": "Atlantis_0.31.0_x64-setup.exe",
+        "url": "https://github.com/anistark/atlantis-web/releases/download/v0.31.0/Atlantis_0.31.0_x64-setup.exe",
+        "size": "12 MB"
+      },
+      {
+        "os": "Linux",
+        "arch": "x64",
+        "format": "AppImage",
+        "filename": "Atlantis_0.31.0_amd64.AppImage",
+        "url": "https://github.com/anistark/atlantis-web/releases/download/v0.31.0/Atlantis_0.31.0_amd64.AppImage",
+        "size": "102 MB"
+      },
+      {
+        "os": "Linux",
+        "arch": "x64",
+        "format": "Debian and Ubuntu",
+        "filename": "Atlantis_0.31.0_amd64.deb",
+        "url": "https://github.com/anistark/atlantis-web/releases/download/v0.31.0/Atlantis_0.31.0_amd64.deb",
+        "size": "18 MB"
+      },
+      {
+        "os": "Linux",
+        "arch": "x64",
+        "format": "Fedora and openSUSE",
+        "filename": "Atlantis-0.31.0-1.x86_64.rpm",
+        "url": "https://github.com/anistark/atlantis-web/releases/download/v0.31.0/Atlantis-0.31.0-1.x86_64.rpm",
+        "size": "18 MB"
+      }
+    ],
+    "archived": false
+  },
+  {
     "version": "0.18.0",
     "tag": "v0.18.0",
     "codename": "The Four Seasons",
@@ -262,7 +411,7 @@
         "size": "23 MB"
       }
     ],
-    "archived": false
+    "archived": true
   },
   {
     "version": "0.7.0",
