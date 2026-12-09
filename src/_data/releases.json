@@ -10,7 +10,7 @@
       "Everything since 0.18.0, the last public release. The versions between were not published, and their own sections below keep the detail.",
       "Agents can ask you a question with three answers to pick from, in their chat, in the Garage, in a group and from a scheduled job, and you answer with one press, in the window or in Hedwig.",
       "Groups: some of your agents in a room of their own, made from the roster's plus, where a message reaches only them.",
-      "Agents can run programs you allow, such as `gh` or `git`, reach folders of yours you open to them, copy, move and delete files, and hand a task to Claude Code with `ask_claude`, each off until you switch it on.",
+      "Agents can run programs you allow, such as `gh` or `git`, reach folders of yours you open to them, and copy, move and delete files, each off until you switch it on.",
       "Bifrost shows what is running now and has a Manual column for jobs you start yourself, and Hedwig shows it whole.",
       "Tron shows what each provider has cost and has left, and the window has a strip along its foot with the machine's CPU, memory and graphics, the provider answering and the versions.",
       "A turn that fails part way keeps what it did, so asking it to carry on picks up from there.",
@@ -37,8 +37,7 @@
         "items": [
           "Programs you allow, such as `gh` or `git`, under Commands on Tron's Access tab, narrowed to the subcommands you want. A program runs as you, directly and never through a shell. An agent can ask you to allow one, with a line on why, and nothing runs until you say yes.",
           "Folders of yours, added as read only or read and write under Folders. A folder that holds Atlantis's own data is refused.",
-          "`copy_file`, `move_file` and `delete_file`, which moves a thing to the Trash. One agent can work in another's home, all but its `SOUL.md`.",
-          "`ask_claude` hands a task to Claude Code, which works in the agent's home and the folders you opened, and answers with what it took and cost. You set whether it may read, edit or do everything, the web, the model and effort, limits on turns, minutes and dollars, which agents and jobs may ask, and which sign-in pays. Tron lists the models Claude Code takes, its account and what asks have cost."
+          "`copy_file`, `move_file` and `delete_file`, which moves a thing to the Trash. One agent can work in another's home, all but its `SOUL.md`."
         ]
       },
       {
@@ -69,7 +68,7 @@
       {
         "type": "Tron, usage and the window",
         "items": [
-          "Tron has seven tabs where it had thirteen. Access holds Folders, the Library, Commands, Calendars, MCP and Claude, with what agents have asked for at the top.",
+          "Tron has seven tabs where it had thirteen. Access holds Folders, the Library, Commands, Calendars and MCP, with what agents have asked for at the top.",
           "Tron's Models tab shows what each provider has cost and has left: a line on each card, and a Usage tab with credits, limits and spend, and for Ollama Cloud a line of spend by day, week or month and a donut by model.",
           "A strip along the foot of the window shows the machine, its CPU, memory and graphics in use, the provider answering with how much is left, and the versions.",
           "Figures read the same whatever the Mac's region is set to, in US dollars and thousands, millions and billions.",
