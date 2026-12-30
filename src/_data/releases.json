@@ -1,5 +1,109 @@
 [
   {
+    "version": "0.32.0",
+    "tag": "v0.32.0",
+    "codename": "The Lark Ascending",
+    "date": "2026-12-30",
+    "stable": true,
+    "notes": "Agents that post to Bluesky and Mastodon, and Hedwig notifications on your devices",
+    "highlights": [
+      "Agents can post to your Bluesky and Mastodon accounts and read them back. You choose which agent may, and everything waits for you to send, change or decline until you say otherwise.",
+      "Hedwig notifies your devices while it is closed, and what agents want to post or change in a skill can be answered from there.",
+      "Tron's Access tab is a grid of cards that say what each holds and warn when something needs fixing.",
+      "Bifrost shows what is running as a lane on the board.",
+      "`atlantis://` links open a place in the app, such as a provider's usage or an agent's chat."
+    ],
+    "sections": [
+      {
+        "type": "Social",
+        "items": [
+          "Agents can post, reply, quote, like and repost on your Bluesky and Mastodon accounts with `post_social`, and read them back with `read_social`. In the new Social card on Tron's Access tab you choose which agent posts to each account and which only read it, and whether each kind of action waits for you or goes straight out.",
+          "Everything starts on wait: you send it, change its words and send it, or decline it, and the agent is told. One switch holds all posting.",
+          "A reviewer you choose can change the posting skills with `edit_skill`, from what it learned of what went out. You pick which skills, and each change waits for you as a diff to apply, change or decline, until you switch it to auto. The skill as it was is kept beside it.",
+          "The Social sheet can set up a weekly review, a Bifrost job every Monday morning."
+        ]
+      },
+      {
+        "type": "Hedwig",
+        "items": [
+          "Hedwig notifies a device while it is closed: a reply to something you sent from it, a job that ran or paused, a note from an agent, and a post or skill change that waits for you. Turn it on under Notifications in Hedwig's Tron, and choose the kinds there. On an iPhone or iPad, add Hedwig to the Home Screen first.",
+          "A device that has Hedwig in front is not notified, a tap opens the chat or the list the notice is about, and the bell beside a device on Tron's Hedwig tab stops its notifications from there.",
+          "What agents want to post waits at the head of Akashic Records with its images, and proposed skill changes under it as a diff. You can send or apply, change or decline each from your device, and the Records tab counts them.",
+          "Tron's Hedwig tab can keep a Mac awake while Hedwig is on, so your devices find it there. Closing the lid still sleeps a Mac with no power and no display.",
+          "An address that sends ten wrong tokens is refused for fifteen minutes, even with the right one, and told how long is left. The logbook notes which it was. A device already logged in is not touched, and making a new token on Tron's Hedwig tab lets everyone try again at once."
+        ]
+      },
+      {
+        "type": "Tron's Access tab",
+        "items": [
+          "The tab is a grid of cards instead of rows. Folders, Commands and MCP list what they hold on the card, and pressing a card opens its settings in a sheet over the tab.",
+          "A card warns when something needs fixing, such as a key missing, a program not found or an MCP server that could not be reached. Hovering the warning says exactly what it is, and the same mark sits beside the sheet's name.",
+          "What agents asked for is the last card, saying how many asks wait. Its sheet lists what is waiting, allowed, taken back and declined, and an allowed ask can be taken back, which removes exactly what it added."
+        ]
+      },
+      {
+        "type": "Bifrost, links and the window",
+        "items": [
+          "Bifrost's Running list is a lane on the board, after Scheduled, with Recurring and Manual after it. Every lane is wider and runs the full height of the window, scrolling its own cards. When they do not all fit, the board scrolls sideways with a swipe or Shift and the wheel, its edge fading where there is more.",
+          "Pressing the provider in the strip along the foot of the window opens that provider's sheet on Tron's Models tab, on Usage.",
+          "An `atlantis://` link opens a place in the app: `atlantis://tron/models/<provider>/usage`, `atlantis://tron/access/commands`, `atlantis://chat/<agent>`, `atlantis://cerebro/<agent>`, or a page alone such as `atlantis://bifrost`. A link only shows a place and never changes anything.",
+          "The tooltips of the strip along the foot of the window are drawn above it, inside the window."
+        ]
+      },
+      {
+        "type": "Fixes",
+        "items": [
+          "A tap on a notification about something in no chat, such as a job that ran, opens Akashic Records. It opened a chat that was not there.",
+          "A sheet closed and asked for again at once stays open. The first closing could shut it a moment later.",
+          "A sheet opens with the focus on its Close mark. A provider's sheet opened on Usage or Config put it on Remove."
+        ]
+      }
+    ],
+    "assets": [
+      {
+        "os": "macOS",
+        "arch": "Universal, Apple Silicon and Intel",
+        "format": "DMG",
+        "filename": "Atlantis_0.32.0_universal.dmg",
+        "url": "https://github.com/anistark/atlantis-web/releases/download/v0.32.0/Atlantis_0.32.0_universal.dmg",
+        "size": "35 MB"
+      },
+      {
+        "os": "Windows",
+        "arch": "x64",
+        "format": "Installer",
+        "filename": "Atlantis_0.32.0_x64-setup.exe",
+        "url": "https://github.com/anistark/atlantis-web/releases/download/v0.32.0/Atlantis_0.32.0_x64-setup.exe",
+        "size": "13 MB"
+      },
+      {
+        "os": "Linux",
+        "arch": "x64",
+        "format": "AppImage",
+        "filename": "Atlantis_0.32.0_amd64.AppImage",
+        "url": "https://github.com/anistark/atlantis-web/releases/download/v0.32.0/Atlantis_0.32.0_amd64.AppImage",
+        "size": "102 MB"
+      },
+      {
+        "os": "Linux",
+        "arch": "x64",
+        "format": "Debian and Ubuntu",
+        "filename": "Atlantis_0.32.0_amd64.deb",
+        "url": "https://github.com/anistark/atlantis-web/releases/download/v0.32.0/Atlantis_0.32.0_amd64.deb",
+        "size": "19 MB"
+      },
+      {
+        "os": "Linux",
+        "arch": "x64",
+        "format": "Fedora and openSUSE",
+        "filename": "Atlantis-0.32.0-1.x86_64.rpm",
+        "url": "https://github.com/anistark/atlantis-web/releases/download/v0.32.0/Atlantis-0.32.0-1.x86_64.rpm",
+        "size": "19 MB"
+      }
+    ],
+    "archived": false
+  },
+  {
     "version": "0.31.0",
     "tag": "v0.31.0",
     "codename": "Lacrimosa",
@@ -299,7 +403,7 @@
         "size": "12 MB"
       }
     ],
-    "archived": false
+    "archived": true
   },
   {
     "version": "0.8.0",
