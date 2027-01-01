@@ -1,5 +1,95 @@
 [
   {
+    "version": "0.33.0",
+    "tag": "v0.33.0",
+    "codename": "Reverie",
+    "date": "2027-01-01",
+    "stable": true,
+    "notes": "Agents that sleep on long chats and wake with a note, and a new look for the house",
+    "highlights": [
+      "An agent can sleep on a long chat, or on what it remembers of the Garage: it writes itself a note of what matters and lets go of the rest, so its next message costs less. You can undo it.",
+      "Agents can sleep by themselves once a long chat has gone quiet. This is off until you turn it on.",
+      "The house in the Oracle can wear another look. The first, Driftwood, is free.",
+      "Typing `/` at the start of a message to an agent lists its skills."
+    ],
+    "sections": [
+      {
+        "type": "Sleep",
+        "items": [
+          "An agent can sleep on a long chat. The bed at the top of a chat has it write itself a note of what matters and clear the rest from its memory, so its next message costs less and it stops losing the start of the conversation. The chat itself stays whole, a line in it shows where the agent slept and opens the note, and an undo beside the line gives the agent its chat back.",
+          "The bed at the top of the Garage shows how much each agent remembers of it, the longest first, and puts any of them to bed there in the same way. That memory is sent with every reply an agent makes in the Garage, and could not be seen before. The note it keeps says who decided what, and it wakes knowing the day it last heard anything there.",
+          "Agents can sleep by themselves. Automatic sleep, under General in Tron and off until you turn it on, puts an agent to bed when its chat or its Garage memory has grown long and nothing has been said there for ten minutes. An agent whose sleep you undo is left awake until that memory has grown a good deal more."
+        ]
+      },
+      {
+        "type": "The Oracle",
+        "items": [
+          "The house in the Oracle can wear another look. The paint roller beside the door button lists them, and the first is Driftwood: limewashed walls, pale oak and terracotta, lamps and benches on the porch and a fire on the sand. It is free, it changes at once, and nobody in the house is moved by it. Picking Atlantis puts the house back as it was.",
+          "The door button in the Oracle's corner, and a chat opened there, stand clear of the strip along the foot of the window. It covered the bottom of both.",
+          "An agent's energy in the Oracle is read off the fuller of its chat and its Garage memory. A short reply in the Garage could show a tired agent as rested."
+        ]
+      },
+      {
+        "type": "Skills",
+        "items": [
+          "Typing `/` at the start of a message to an agent lists its skills, its own and the common ones, with what each does and a mark on those it uses only when asked. Type to narrow the list, and Enter or Tab picks one.",
+          "A message about a page of the library can use a skill. The skill was ignored before."
+        ]
+      },
+      {
+        "type": "Fixes",
+        "items": [
+          "An agent in the Garage knows what it answered another agent outside it. It was shown the question and not its own answer, so it could say it had never done work it had finished. Answers given before this update are shown to it too.",
+          "A thinking model run by Ollama on your machine has twice the room for a reply, 8,192 tokens, when the agent sets no length of its own, so it is less likely to spend it all thinking and answer with nothing.",
+          "Reply length in an agent's sheet shows what a local model really gets. It could say 16,000 where the reply was held to 4,096."
+        ]
+      }
+    ],
+    "assets": [
+      {
+        "os": "macOS",
+        "arch": "Universal, Apple Silicon and Intel",
+        "format": "DMG",
+        "filename": "Atlantis_0.33.0_universal.dmg",
+        "url": "https://github.com/anistark/atlantis-web/releases/download/v0.33.0/Atlantis_0.33.0_universal.dmg",
+        "size": "36 MB"
+      },
+      {
+        "os": "Windows",
+        "arch": "x64",
+        "format": "Installer",
+        "filename": "Atlantis_0.33.0_x64-setup.exe",
+        "url": "https://github.com/anistark/atlantis-web/releases/download/v0.33.0/Atlantis_0.33.0_x64-setup.exe",
+        "size": "13 MB"
+      },
+      {
+        "os": "Linux",
+        "arch": "x64",
+        "format": "AppImage",
+        "filename": "Atlantis_0.33.0_amd64.AppImage",
+        "url": "https://github.com/anistark/atlantis-web/releases/download/v0.33.0/Atlantis_0.33.0_amd64.AppImage",
+        "size": "102 MB"
+      },
+      {
+        "os": "Linux",
+        "arch": "x64",
+        "format": "Debian and Ubuntu",
+        "filename": "Atlantis_0.33.0_amd64.deb",
+        "url": "https://github.com/anistark/atlantis-web/releases/download/v0.33.0/Atlantis_0.33.0_amd64.deb",
+        "size": "19 MB"
+      },
+      {
+        "os": "Linux",
+        "arch": "x64",
+        "format": "Fedora and openSUSE",
+        "filename": "Atlantis-0.33.0-1.x86_64.rpm",
+        "url": "https://github.com/anistark/atlantis-web/releases/download/v0.33.0/Atlantis-0.33.0-1.x86_64.rpm",
+        "size": "19 MB"
+      }
+    ],
+    "archived": false
+  },
+  {
     "version": "0.32.0",
     "tag": "v0.32.0",
     "codename": "The Lark Ascending",
@@ -332,7 +422,7 @@
         "size": "18 MB"
       }
     ],
-    "archived": false
+    "archived": true
   },
   {
     "version": "0.8.1",
